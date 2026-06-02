@@ -176,7 +176,3 @@ Undo Booking Of Inception
 
 ---
 
-## Author
-
-**Kaushal Rajmandai**  
-DSA Mini Project — C++
